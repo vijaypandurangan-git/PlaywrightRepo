@@ -1,0 +1,26 @@
+{
+  "registerUser": {
+    "name": "Framework User",
+    "emailPrefix": "framework.user",
+    "password": "SecurePass123!",
+    "firstName": "Framework",
+    "lastName": "User",
+    "company": "QE Labs",
+    "address": "123 Placeholder Lane",
+    "country": "United States",
+    "state": "California",
+    "city": "San Francisco",
+    "zipcode": "94105",
+    "mobileNumber": "+15555550100",
+    "birth": {
+      "day": "10",
+      "month": "6",
+      "year": "1995"
+    }
+  },
+  "loginUser": {
+    "name": "Existing Framework User",
+    "email": "existing.user@example.com",
+    "password": "ExistingPass123!"
+  }
+}
